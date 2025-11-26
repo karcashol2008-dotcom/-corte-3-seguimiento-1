@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "nombre": "Laptop Gamer",
+    "precio": 1500
+  },
+  {
+    "id": 2,
+    "nombre": "Mouse Inalámbrico",
+    "precio": 25
+  }
+]
